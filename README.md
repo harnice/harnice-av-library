@@ -12,3 +12,7 @@ python check.py                         # CI merge gate
 ```
 
 Harness scripts import `neutrik.py` (the chooser), not the generator.
+
+## License
+
+This library is under the MIT License. You may use, change, and share anything in it. See `LICENSE`.
